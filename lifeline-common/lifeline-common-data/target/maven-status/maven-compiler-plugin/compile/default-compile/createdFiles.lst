@@ -1,0 +1,5 @@
+com\tianxin\lifeline\common\data\config\MybatisPlusConfig$1.class
+com\tianxin\lifeline\common\data\config\RedisConfig.class
+com\tianxin\lifeline\common\data\config\MybatisPlusConfig.class
+com\tianxin\lifeline\common\data\handler\PostGisGeometryHandler.class
+com\tianxin\lifeline\common\data\entity\BaseEntity.class
